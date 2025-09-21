@@ -1,0 +1,70 @@
+.banner {
+  position: relative;
+  width: 100%;
+  height: 450px; /* Slightly taller for better visual impact */
+  overflow: hidden; /* Ensure image doesn't overflow */
+}
+
+.banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.8); /* Slightly darken image for text contrast */
+}
+
+.bannerText {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.6); /* Slightly darker background for readability */
+  padding: 1.5rem 2rem; /* More padding for a spacious feel */
+  border-radius: 8px; /* Rounded corners for modern look */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Subtle shadow for depth */
+  max-width: 90%; /* Prevent overflow on small screens */
+}
+
+.bannerText h2 {
+  font-size: 2.5rem; /* Larger for emphasis */
+  font-weight: 700; /* Bolder for impact */
+  margin-bottom: 1.2rem; /* More spacing */
+  line-height: 1.2; /* Better readability */
+}
+
+.bannerButton {
+  display: inline-block;
+  background: #444; /* Slightly lighter than #333 for contrast */
+  color: #fff;
+  padding: 0.75rem 1.5rem; /* Larger padding for better click area */
+  border-radius: 5px;
+  font-size: 1.1rem; /* Slightly larger text */
+  font-weight: 500; /* Medium weight for clarity */
+  transition: background 0.3s ease, transform 0.2s ease; /* Smooth hover effects */
+}
+
+.bannerButton:hover {
+  background: #555; /* Lighter on hover */
+  transform: translateY(-2px); /* Subtle lift effect */
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .banner {
+    height: 300px; /* Shorter for mobile */
+  }
+
+  .bannerText h2 {
+    font-size: 1.8rem; /* Smaller heading */
+  }
+
+  .bannerText {
+    padding: 1rem 1.5rem; /* Less padding */
+  }
+
+  .bannerButton {
+    padding: 0.6rem 1.2rem; /* Smaller button */
+    font-size: 1rem;
+  }
+}

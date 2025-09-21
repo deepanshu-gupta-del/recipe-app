@@ -1,0 +1,33 @@
+.recipesContainer {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.recipeList {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+  list-style: none;
+}
+
+.recipeItem {
+  text-align: center;
+}
+
+.recipeItem img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.recipeItem h3 {
+  margin-top: 0.5rem;
+  font-size: 1.2rem;
+}
+
+.error {
+  color: red;
+  text-align: center;
+}
